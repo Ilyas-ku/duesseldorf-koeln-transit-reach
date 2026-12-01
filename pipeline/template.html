@@ -192,7 +192,7 @@ const FILL = [.38, .31, .25, .20, .16];
 const RISK = [5, 10, 20], RISK_COLORS = ["#AC1E63", "#D5287C", "#FF3396"], RISK_FILL = [.22, .30, .40];
 const WALK = 80 / 60 / 1.3;                       // m/s along the street: 4.8 km/h on a 1.3x detour
 const ACCESS_M = 1000, TRANSFER_M = 400, BUFFER_S = 120, HORIZON_S = 3600;
-// commute cost: a door-to-door trip of up to 90 min by timetable counts, the
+// hours lost: a door-to-door trip of up to 90 min by timetable counts, the
 // reliable version is followed for up to 2 h; the way back starts 9 h after arrival
 const COST_MAX_S = 5400, COST_H = 7200, WORKDAY_S = 9 * 3600;
 // the cost is averaged over arrivals from 30 min before to 30 min after the
@@ -209,7 +209,7 @@ const T = {
     here: "Start:", clickHint: "Click the map or drag the white dot to move the start.",
     outside: "Outside the area with timetable data — pick a point in {{REGION_EN}}.",
     notFound: "Nothing found in {{REGION_EN}} for that.",
-    vTime: "Travel time", vRisk: "Delay risk", vCost: "Commute cost", arrive: "Arrive at work by",
+    vTime: "Travel time", vRisk: "Delay risk", vCost: "Hours lost", arrive: "Arrive at work by",
     days: "Commute days per year", daysTxt: d => `${d} (about ${Math.round(d / 46)} a week)`,
     costSub: (d, days, a, b) => `Time lost against the timetable ${d}, both ways, as if all ${days} commute days of the year went like this; arrivals averaged over ${a}–${b}.`,
     day: "What kind of day", dayLevels: ["Very good day", "Good day", "Average day", "Bad day", "Very bad day"],
@@ -254,7 +254,7 @@ const T = {
     here: "Start:", clickHint: "Auf die Karte klicken oder den weißen Punkt ziehen, um den Start zu verschieben.",
     outside: "Außerhalb des Gebiets mit Fahrplandaten – bitte einen Punkt {{IN_REGION_DE}} wählen.",
     notFound: "Dazu wurde {{IN_REGION_DE}} nichts gefunden.",
-    vTime: "Fahrzeit", vRisk: "Verspätungsrisiko", vCost: "Pendelkosten", arrive: "Bei der Arbeit sein um",
+    vTime: "Fahrzeit", vRisk: "Verspätungsrisiko", vCost: "Zeitverlust", arrive: "Bei der Arbeit sein um",
     days: "Pendeltage pro Jahr", daysTxt: d => `${d} (etwa ${Math.round(d / 46)} pro Woche)`,
     costSub: (d, days, a, b) => `Zeitverlust gegenüber dem Fahrplan ${d}, hin und zurück, als ob alle ${days} Pendeltage im Jahr so liefen; gemittelt über Ankunft ${a}–${b}.`,
     day: "Was für ein Tag", dayLevels: ["Sehr guter Tag", "Guter Tag", "Durchschnittlicher Tag", "Schlechter Tag", "Sehr schlechter Tag"],

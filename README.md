@@ -17,9 +17,11 @@ and how far that reach shrinks once real delays and cancellations are counted.
   14 Oct 2025). `pipeline/db2025_rail.py` builds these tables.
 - **Routing:** a forward Connection Scan runs in the browser on every change;
   walking 4.8 km/h on a 1.3× detour, ≥2 min per transfer.
-- **Commute cost:** home ● and work ◆; a reverse Connection Scan (latest departure that still
-  arrives by the chosen time) in the morning and a forward one 9 h later, timetable vs. the
-  chosen reliability level, averaged over arrivals ±30 min, times the commute days a year.
+- **Hours lost:** put ◆ on a point, say your office; every other point is coloured by the hours
+  a year lost to delays when travelling between the two 5 days a week. A reverse Connection Scan
+  (latest departure that still arrives by the chosen time) in the morning and a forward one 9 h
+  later, timetable vs. the chosen kind of day (very good to very bad), averaged over arrivals
+  ±30 min, times the days a year.
 - **Population:** Zensus 2022, 100 m grid.
 
 Same method as the Rhein-Main and Munich maps: https://ilyas-ku.github.io/rhein-main-transit-reach/ ,
